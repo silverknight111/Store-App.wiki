@@ -7,11 +7,26 @@ WEBSITE: The website where items can be purchased
 TRANSACTION: The entire process of completing an action to get the desired result
 
 ## Setup
+### Subscription
+**Options:**
+* Price. Default: 0/free
+* Required previous purchases. Default: none
+* Required active subscriptions. Default: none
+* DOCMD. No default/null. May have multiple values with specified ticks between running. 
+* UNDOCMD. No default/null. May have multiple values with specified ticks between running. 
 
-## Cases
+### Single Item
+**Options:**
+* Price. Default: 0/free
+* Required previous purchases. Default: none
+* Required active subscriptions. Default: none
+* DOCMD. No default/null. May have multiple values with specified ticks between running. 
+* UNDOCMD. No default/null. May have multiple values with specified ticks between running. 
+
+## Case Functions
 ### Subscription
 **When subscribing:** Player completes the purchase process > the specified DOCMD is sent to the SERVER > the SERVER runs the specified DOCMD > the SERVER tells the WEBSITE that the action is complete > TRANSACTION complete
 
 **When unsubscribing:** Player initiates un-subscription on an account page > the WEBSITE sends the UNDOCMD to the SERVER > the SERVER runs the UNDOCMD > the SERVER tells the WEBSITE that the action is complete > TRANSACTION complete
 
-### Stomethdkjfd
+### S
