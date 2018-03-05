@@ -1,10 +1,10 @@
 ## Definitions
-DOCMD: The specified command that is run to complete the related action and/or purchase
-UNDOCMD: The specified command that is run to undo the changes of the DOCMD
-PLAYER: The user/customer/player who is making the purchase
-SERVER: The Minecraft server where the DOCMD and UNDOCMD are run
-WEBSITE: The website where items can be purchased
-TRANSACTION: The entire process of completing an action to get the desired result
+* DOCMD: The specified command that is run to complete the related action and/or purchase
+* UNDOCMD: The specified command that is run to undo the changes of the DOCMD
+* PLAYER: The user/customer/player who is making the purchase
+* SERVER: The Minecraft server where the DOCMD and UNDOCMD are run
+* WEBSITE: The website where items can be purchased
+* TRANSACTION: The entire process of completing an action to get the desired result
 
 ## Setup
 ### Subscription
