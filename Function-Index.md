@@ -11,4 +11,5 @@ TRANSACTION: The entire process of completing an action to get the desired resul
 ## Cases
 ### Subscription
 **When subscribing:** Player completes the purchase process > the specified DOCMD is sent to the SERVER > the SERVER runs the specified DOCMD > the SERVER tells the WEBSITE that the action is complete > TRANSACTION complete
+
 **When unsubscribing:** Player initiates un-subscription on an account page > the WEBSITE sends the UNDOCMD to the SERVER > the SERVER runs the UNDOCMD > the SERVER tells the WEBSITE that the action is complete > TRANSACTION complete
