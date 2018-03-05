@@ -24,6 +24,9 @@
 * UNDOCMD. No default/null. May have multiple values with specified ticks between running. 
 
 ## Case Functions
+### Notes
+The DOCMD and UNDOCMD are sent to the SERVER each time so that all of them can be updated easily and so that the server owner does not have to configure commands to run based on certain actions taken on the WEBSITE. Basically, it's for simplicity, which is what we're all about. 
+
 ### Subscription
 **When subscribing:** Player completes the purchase process > the specified DOCMD is sent to the SERVER > the SERVER runs the specified DOCMD > the SERVER tells the WEBSITE that the action is complete > TRANSACTION complete
 
